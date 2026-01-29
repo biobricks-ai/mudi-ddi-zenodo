@@ -1,0 +1,36 @@
+schema: '2.0'
+stages:
+  download:
+    cmd: python stages/01_download.py
+    deps:
+    - path: stages/01_download.py
+      hash: md5
+      md5: 4afaf82fdc95246b7c2d79c97764da74
+      size: 906
+    outs:
+    - path: download/MUDI
+      hash: md5
+      md5: 7dd35ab66040baede83978dddac64f2b.dir
+      size: 96661753
+      nfiles: 2594
+    - path: download/MUDI.zip
+      hash: md5
+      md5: 958331241c79987b89ca1f20af181192
+      size: 54295636
+  build:
+    cmd: python stages/02_build.py
+    deps:
+    - path: download/MUDI
+      hash: md5
+      md5: 7dd35ab66040baede83978dddac64f2b.dir
+      size: 96661753
+      nfiles: 2594
+    - path: stages/02_build.py
+      hash: md5
+      md5: d46998868b9bf07f0c4a9b2e34c857ce
+      size: 2842
+    outs:
+    - path: brick/mudi_ddi.parquet
+      hash: md5
+      md5: e23d95ab749eb36735f203e6cb8aa8d3
+      size: 2590934

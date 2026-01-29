@@ -1,0 +1,24 @@
+{
+  "@context": [
+    "http://www.w3.org/ns/csvw",
+    {
+      "schema": "https://schema.org/",
+      "dcat": "http://www.w3.org/ns/dcat#",
+      "dcterms": "http://purl.org/dc/terms/",
+      "prov": "http://www.w3.org/ns/prov#"
+    }
+  ],
+  "@type": "schema:Dataset",
+  "schema:name": "mudi-ddi-zenodo",
+  "schema:description": "MUDI (Multimodal Biomedical Dataset for Understanding Pharmacodynamic Drug-Drug Interactions) is a comprehensive dataset designed for DDI prediction tasks. It contains drug-drug interaction pairs labeled with interaction types (e.g., Synergism, Antagonism). The dataset includes structural information (SMILES) and other metadata for the drugs involved. This brick combines the train and test splits into a single parquet file with a 'split' column. It is suitable for training and evaluating machine learning models for DDI prediction.",
+  "schema:keywords": ["drug-drug interaction", "pharmacodynamics", "DDI", "multimodal", "biomedical"],
+  "dcterms:license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "schema:dateCreated": "2026-01-29",
+  "schema:version": "1.0.0",
+  "schema:creator": {"@type": "schema:Organization", "schema:name": "BioBricks.ai"},
+  "dcat:distribution": [{
+    "@type": "dcat:Distribution",
+    "dcat:downloadURL": "brick/mudi_ddi.parquet",
+    "dcat:mediaType": "application/x-parquet"
+  }]
+}

@@ -1,0 +1,24 @@
+{
+  "@context": {
+    "prov": "http://www.w3.org/ns/prov#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "schema": "https://schema.org/"
+  },
+  "@type": "prov:Entity",
+  "prov:wasGeneratedBy": {
+    "@type": "prov:Activity",
+    "prov:wasAssociatedWith": "BioBricks.ai Agentic Builder",
+    "prov:startedAtTime": "2026-01-29T00:00:00Z"
+  },
+  "prov:wasDerivedFrom": {
+    "@type": "prov:Entity",
+    "schema:url": "https://zenodo.org/records/15544552",
+    "schema:name": "MUDI: A Multimodal Biomedical Dataset for Understanding Pharmacodynamic Drug-Drug Interactions",
+    "dcterms:publisher": "Zenodo",
+    "dcterms:issued": "2025-05-30",
+    "dcterms:license": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "schema:citation": "Please cite the original Zenodo record: https://doi.org/10.5281/zenodo.15544552"
+  },
+  "dcterms:accessRights": "Open Access (CC-BY-NC 4.0)",
+  "prov:generatedAtTime": "2026-01-29T00:00:00Z"
+}

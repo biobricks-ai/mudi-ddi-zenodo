@@ -1,0 +1,66 @@
+{
+  "@context": "http://www.w3.org/ns/csvw",
+  "tables": [{
+    "url": "brick/mudi_ddi.parquet",
+    "tableSchema": {
+      "columns": [
+        {
+          "name": "drug1_id",
+          "titles": "Drug 1 ID",
+          "dc:description": "Identifier for the first drug (DrugBank ID)",
+          "datatype": "string",
+          "required": true
+        },
+        {
+          "name": "drug1_name",
+          "titles": "Drug 1 Name",
+          "dc:description": "Common name of the first drug",
+          "datatype": "string"
+        },
+        {
+          "name": "drug1_smiles",
+          "titles": "Drug 1 SMILES",
+          "dc:description": "SMILES representation of the first drug",
+          "datatype": "string",
+          "propertyUrl": "http://semanticscience.org/resource/CHEMINF_000018"
+        },
+        {
+          "name": "interaction",
+          "titles": "Interaction Type",
+          "dc:description": "Type of interaction between the two drugs (e.g., Synergism)",
+          "datatype": "string",
+          "required": true
+        },
+        {
+          "name": "drug2_id",
+          "titles": "Drug 2 ID",
+          "dc:description": "Identifier for the second drug (DrugBank ID)",
+          "datatype": "string",
+          "required": true
+        },
+        {
+          "name": "drug2_name",
+          "titles": "Drug 2 Name",
+          "dc:description": "Common name of the second drug",
+          "datatype": "string"
+        },
+        {
+          "name": "drug2_smiles",
+          "titles": "Drug 2 SMILES",
+          "dc:description": "SMILES representation of the second drug",
+          "datatype": "string",
+          "propertyUrl": "http://semanticscience.org/resource/CHEMINF_000018"
+        },
+        {
+          "name": "split",
+          "titles": "Dataset Split",
+          "dc:description": "Indicates if the record belongs to the 'train' or 'test' set",
+          "datatype": "string"
+        }
+      ],
+      "primaryKey": ["drug1_id", "drug2_id", "split"],
+      "aboutUrl": "Interaction between {drug1_name} and {drug2_name}"
+    }
+  }],
+  "dc:conformsTo": "http://www.w3.org/ns/csvw"
+}
