@@ -1,0 +1,40 @@
+{
+  "@context": "../../context/source.context.jsonld",
+  "@type": "dcat:Dataset",
+  "@id": "https://biobricks.ai/bricks/mudi-ddi-zenodo",
+  "dcterms:title": "MUDI: A Multimodal Biomedical Dataset for Understanding Pharmacodynamic Drug-Drug Interactions",
+  "dcterms:description": "MUDI is a multimodal biomedical dataset for pharmacodynamic drug-drug interaction (DDI) prediction, containing DDI pairs labeled with interaction types (e.g. Synergism, Antagonism) plus molecular images, molecular graphs (GraphML), SMILES and drug metadata. This brick combines the train and test splits into a single parquet file. It is downloaded from Zenodo record 15544552 (Can, Le, Ngo, Tran).",
+  "dcterms:license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "biobricks:licenseName": "CC BY-NC 4.0",
+  "biobricks:licenseClass": "restricted",
+  "biobricks:merckCommercialUse": "prohibited",
+  "biobricks:licenseEvidence": [
+    {
+      "source": "https://zenodo.org/records/15544552",
+      "quote": "Creative Commons Attribution Non Commercial 4.0 International",
+      "confidence": "high"
+    },
+    {
+      "source": ".bb/brick.jsonld (dcterms:license)",
+      "quote": "\"dcterms:license\": \"https://creativecommons.org/licenses/by-nc/4.0/\"",
+      "confidence": "high"
+    },
+    {
+      "source": "stages/01_download.py",
+      "quote": "url = \"https://zenodo.org/api/records/15544552/files/MUDI.zip/content\"",
+      "confidence": "high"
+    }
+  ],
+  "biobricks:reviewed": false,
+  "biobricks:reviewNotes": "Determined by licensing-provenance annotation agent (Claude). The Zenodo landing page for record 15544552 (MUDI) explicitly states the license is Creative Commons Attribution Non Commercial 4.0 International (CC BY-NC 4.0), matching the license already recorded in the brick's .bb/brick.jsonld. NC = non-commercial only: class=restricted, commercial=prohibited for a commercial licensee such as Merck. This determination is high-confidence and clear-cut.",
+  "prov:wasDerivedFrom": [
+    {
+      "@type": "dcat:Dataset",
+      "@id": "https://zenodo.org/records/15544552",
+      "dcterms:title": "MUDI: A Multimodal Biomedical Dataset for Understanding Pharmacodynamic Drug-Drug Interactions",
+      "dcterms:license": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "dcat:downloadURL": "https://zenodo.org/api/records/15544552/files/MUDI.zip/content",
+      "dcterms:publisher": "Zenodo"
+    }
+  ]
+}
